@@ -1,0 +1,1 @@
+These documents attempt to distil lessons from the field work into a simple to follow protocol's document and associated scripts. These wiki pages are based on a series of field and lab notes prepared in LaTeX and are a work in progress.
